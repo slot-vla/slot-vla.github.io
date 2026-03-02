@@ -1,4 +1,4 @@
-# LIBERO-Mem website.
+# LIBERO+ and SlotVLA  
+An Object–Relation-Centric Framework for Multitask Robotic Manipulation.
 
-This site is provided as the link for the AAAI 2025 submission "Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective" after its acceptance.
-
+This website serves as the official project page for the ICRA 2026 paper "SlotVLA: Towards Modeling of Object-Relation Representations in Robotic Manipulation".
