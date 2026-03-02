@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html>
+<style>
+  table.libero {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 14px;
+    color: #222;
+    background-color: #fafafa;
+  }
+
+  table.libero thead {
+    background-color: #e8f0fe;
+    border-bottom: 2px solid #b6c9ff;
+  }
+
+  table.libero th, table.libero td {
+    text-align: left;
+    padding: 10px 12px;
+    vertical-align: top;
+  }
+
+  table.libero th {
+    font-weight: 600;
+    color: #1a237e;
+    letter-spacing: 0.02em;
+  }
+
+  table.libero tbody tr:nth-child(odd) {
+    background-color: #fdfdfd;
+  }
+
+  table.libero tbody tr:nth-child(even) {
+    background-color: #f3f6fc;
+  }
+
+  table.libero tbody tr:hover {
+    background-color: #e1ebff;
+    transition: background-color 0.2s ease;
+  }
+
+  table.libero td {
+    border-bottom: 1px solid #ddd;
+  }
+
+  table.libero td br {
+    line-height: 1.4;
+  }
+</style>
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="SlotVLA: Towards Modeling of Object-Relation Representationsin Robotic Manipulation">
+  <meta name="keywords" content="embodied AI, benchmark, object-centric learning, robot manipulation">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta property="og:image" content="./static/images/liberomem.png"/>
+  <link rel="image_src" href="./static/images/liberoplus.png">
+  <link rel="icon"
+        type="image/x-icon"
+        href="./static/images/liberoplus.ico"/>
+
+  <title>SlotVLA: Towards Modeling of Object-Relation Representationsin Robotic Manipulation</title>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EDF010G6PN"></script>
+  <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-EDF010G6PN');
+
+
+  </script>
+
+  <script type="module"
+          src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script type="text/javascript" src="https://code.jquery.com/jquery-1.11.0.min.js"></script>
+  <script type="text/javascript" src="https://code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+  <script src="https://unpkg.com/interactjs/dist/interact.min.js"></script>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" type="text/css" href="./static/slick/slick.css"/>
+  <link rel="stylesheet" type="text/css" href="./static/slick/slick-theme.css"/>
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+<body>
+
+<nav class="navbar" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
+</nav>
+
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container">
+      <div class="container has-text-centered">
+        <h1 class="title is-1 publication-title">
+          SlotVLA: Towards Modeling of Object-Relation Representationsin Robotic Manipulation
+        </h1>
+        
+        <div class="column is-full_width">
+          <h2 class="title is-4">AAAI 2026</h2>
+        </div>
+        <!-- <br> -->
+        <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              <a href="https://scholar.google.com/citations?user=mJuHh7UAAAAJ">Taisei Hanyu</a><sup>*,1</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            </span>
+            <span class="author-block">
+              <a href="https://scholar.google.com/citations?user=LZb_-BwAAAAJ">Nhat Chung</a><sup>*,2</sup></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            </span>
+            <span class="author-block">
+              <a href="https://scholar.google.com/citations?user=nsoYvw8AAAAJ">Huy Le</a><sup>2</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            </span>
+            <span class="author-block">
+            <a href="https://scholar.google.com/citations?user=PhqGEY8AAAAJ">Toan Nguyen</a><sup>2</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            </span>
+            <br>
+            </span>
+            <span class="author-block">
+            <a href="https://uark-aicv.github.io/team/frederick_bumgarner.html">Yuki Ikebe</a><sup>1</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            </span>
+            </span>
+            <span class="author-block">
+            <a href="https://scholar.google.com/citations?user=_NIyeykAAAAJ">Anthony Gunderman</a><sup>1</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            </span>
+            <span class="author-block">
+            <a href="https://scholar.google.com/citations?user=_NIyeykAAAAJ">Duy Nguyen Ho Minh</a><sup>3,7,8</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            </span>
+            </span>
+            <span class="author-block">
+            <a href="https://scholar.google.com/citations?user=Iyvx8vcAAAAJ">Khoa Vo</a><sup>1</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            </span>
+            </span>
+          <br>
+          <span class="author-block">
+            <a href="https://scholar.google.com/citations?user=9luXdEIAAAAJ">Tung Kieu</a><sup>4</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+          </span>
+          <span class="author-block">
+            <a href="https://scholar.google.com/citations?user=TF2LRvMAAAAJ">Kashu Yamazaki</a><sup>5</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+          </span>
+          <span class="author-block">
+            <a href="https://scholar.google.com/citations?user=jGiFLP8AAAAJ">Chase Rainwater</a><sup>1</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+          </span>
+          <span class="author-block">
+            <a href="https://scholar.google.com/citations?user=gEbaF0sAAAAJ">Anh Nguyen</a><sup>6</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+          </span>
+          <span class="author-block">
+            <a href="https://scholar.google.com/citations?user=8ck0k_UAAAAJ">Ngan Le</a><sup>1</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+          </span>
+        </div>
+        <br>
+        <div class="is-size-5 publication-authors">
+          <span class="author-block"><sup>*</sup>Equal contributions</span>&nbsp;&nbsp;<br>
+          <span class="author-block"><sup>1</sup>University of Arkansas</span>&nbsp;&nbsp;<br>
+          <span class="author-block"><sup>2</sup>FPT Software AI Center</span>&nbsp;&nbsp;
+          <span class="author-block"><sup>3</sup>University of Stuttgart</span>&nbsp;&nbsp;
+          <span class="author-block"><sup>4</sup>Aalborg University</span>&nbsp;&nbsp;
+          <span class="author-block"><sup>5</sup>Carnegie Mellon University</span>&nbsp;&nbsp;<br>
+          <span class="author-block"><sup>6</sup>University of Liverpool</span>&nbsp;&nbsp;<br>
+          <span class="author-block"><sup>7</sup>German Research Center for Artificial Intelligence (DFKI)</span>&nbsp;&nbsp;<br>
+          <span class="author-block"><sup>8</sup>Max Planck Research School for Intelligent Systems (IMPRS-IS)</span>&nbsp;&nbsp;
+        </div>
+        
+        <div class="column has-text-centered">
+          <div class="publication-links">
+            <span class="link-block">
+                <a href="" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+            <span class="link-block">
+                <a href=" https://arxiv.org/abs/2511.06754" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+            </span>
+            <span class="link-block">
+              <a href=""
+                 class="external-link button is-normal is-rounded is-dark">
+                <span class="icon">
+                    <i class="fab fa-github"></i>
+                </span>
+                <span>Code</span>
+                </a>
+            </span>
+            <!-- Dataset Link. -->
+            <span class="link-block">
+              <a href="https://huggingface.co/libero-plus"
+                 class="external-link button is-normal is-rounded is-dark">
+                <span class="icon">
+                    <i class="far fa-images"></i>
+                </span>
+                <span>Data</span>
+                </a>
+              </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero teaser">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div id="wrapper"> 
+	<div style="max-width: 1200px; margin: 0 auto;">
+  	<img
+    		src="./static/images/liberoplus.png"
+    		alt="Scene overview"
+    		style="width: 100%; height: auto; display: block; object-fit: cover;"
+  	/>
+  </div>
+  <div class="clear"></div> 
+  </div>
+  <h2 class="subtitle has-text-centered">
+    <br> Object–relation-centric multitask robotic manipulation for efficient, interpretable control.
+    <br> – LIBERO+: Object-annotated benchmark for structured reasoning.
+    <br> – SlotVLA: Slot-based model for action generation from compact object–relation representations.
+  </h2>
+  </div>  
+  </div>
+</section>
+
+<section class="section">
+  <div class="container is-max-desktop">
+
+    <!-- Abstract. -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+<p style="font-family: 'Segoe UI', Roboto, Arial, sans-serif; line-height: 1.6; color: #222; font-size: 18px;">
+  Inspired by how humans reason over discrete objects and their relationships, we explore whether compact object-centric and object-relation representations can form a foundation for multitask robotic manipulation. Most exist- ing robotic multitask models rely on dense embeddings that entangle both object and background cues, raising concerns about both efficiency and interpretability. In contrast, we study object–relation-centric representations as a pathway to more structured, efficient, and explainable visuomotor control. Our contributions are two-fold. First, we introduce LIBERO+, a fine-grained benchmark dataset designed to enable and evaluate object-relation reasoning in robotic manipulation. Unlike prior datasets, LIBERO+ provides object-centric annotations that enrich demonstrations with box- and mask-level labels as well as instance-level temporal tracking, supporting compact and interpretable visuomotor representations. Second, we propose SlotVLA, a slot-attention–based framework that captures both objects and their relations for action decoding. It uses a slot-based visual tokenizer to maintain consistent temporal object representations, a relation-centric decoder to produce task-relevant embeddings, and an LLM-driven module that translates these embeddings into executable actions. Experi- ments on LIBERO+ demonstrate that object-centric slot and object-relation slot representations drastically reduce the num- ber of required visual tokens, while providing competitive generalization. Together, LIBERO+ and SlotVLA provide a compact, interpretable, and effective foundation for advancing object–relation-centric robotic manipulation.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--/ Abstract. -->
+  </div>
+</section>
+
+
+<section class="hero teaser">
+  <div class="hero-body">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Key Contributions</h2>
+      </div>
+    </div>
+    <div class="container is-max-desktop">
+      <div class="content has-text-justified">
+        <p><strong>LIBERO+</strong> augments demonstrations with structured object-centric annotations across RGB and depth:</p>
+
+        <ul>
+          <li><strong>Bounding boxes:</strong> 2D spatial anchors for object localization and token extraction.</li>
+          <li><strong>Object masks:</strong> Pixel-level segmentation to preserve object boundaries and avoid background entanglement.</li>
+          <li><strong>Temporal instance IDs:</strong> Consistent object identities across frames (e.g., plate1, plate2) for long-horizon tracking.</li>
+          <li><strong>Masked depth maps:</strong> Per-pixel depth within object regions to encode occlusion and relative distance for gripper–object reasoning.</li>
+          <li><strong>Task-relevant objects:</strong> Objects explicitly referenced in the task (e.g., robot, bowl, cabinet).</li>
+        </ul>
+        
+        <p>
+        LIBERO+ contains four subsets—Goal, Object, Spatial, and Long—each emphasizing different manipulation challenges while maintaining structured object–relation annotations. 
+        We retain native action labels but remove redundant no-op actions to reduce idle frames and improve alignment between object dynamics and supervision. 
+        The result is a compact, semantically grounded benchmark designed for efficient and interpretable object–relation-centric VLA reasoning.
+        The statistical summary of LIBERO+, constructed from four subsets: LIBERO-Object (L-Object), LIBERO-Goal (L- Goal), LIBERO-Spatial (L-Spatial), and LIBERO-Long (L- Long), is presented in Table I.  
+      </p>
+      </div>
+
+        <div style="max-width: 1200px; margin: 0 auto; text-align: center;">
+  <img 
+    src="./static/images/liberonovelty.png"
+    alt="Novelty of LIBERO"
+    style="width: 60%; height: auto; display: inline-block; object-fit: cover;"
+  />
+</div>
+
+<div><p>
+      <div class="content has-text-justified"><br>
+
+      </div>
+      <div class="content has-text-justified">
+        <p>
+          <em style="color:#007b83;">Slot-VLA:</em> an object-relation-centric VLA framework that combines object-centric slots with relation-centric tokens. The object slots capture disentangled entities from the environment and are filtered for task relevance, while the relation tokens (e.g., gripper-object interactions) encode task-aware interactions. Together, they yield a compact and interpretable representation for action decoding.
+        </p>
+      </div>
+        <div style="max-width: 1200px; margin: 0 auto;">
+  	<img
+    		src="./static/images/slotvla.png"
+    		alt="slotvla"
+    		style="width: 100%; height: auto; display: block; object-fit: cover;"
+  	/>
+	</div>
+    </div>
+  </div>
+</section>
+
+<!-- <section class="hero teaser">
+  <div class="hero-body">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Visualizations</h2>
+        <p class="subtitle is-6">LIBERO-Mem tasks T1–T10 with ordered subgoal notes</p>
+      </div>
+    </div>
+
+    <div class="container is-max-desktop">
+      <div class="columns is-multiline is-centered">
+
+        <!-- T1 
+        <div class="column is-12-mobile is-half-tablet is-half-desktop">
+          <figure class="has-text-centered">
+            <video autoplay muted loop playsinline controls preload="metadata" style="width:100%; height:auto;">
+              <source src="./static/videos/T1 - pick up the bowl and place it back on the plate.mp4" type="video/mp4">
+            </video>
+            <figcaption class="content has-text-left is-size-7 mt-2">
+              <strong>T1 · pick up the bowl and place it back on the plate</strong>
+              <p class="has-text-grey is-italic">Subgoals</p>
+              <ul>
+                <li>one: bowl 1 on plate 1</li>
+              </ul>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- T2
+        <div class="column is-12-mobile is-half-tablet is-half-desktop">
+          <figure class="has-text-centered">
+            <video autoplay muted loop playsinline controls preload="metadata" style="width:100%; height:auto;">
+              <source src="./static/videos/T2 - lift the bottle and put it down on the plate.mp4" type="video/mp4">
+            </video>
+            <figcaption class="content has-text-left is-size-7 mt-2">
+              <strong>T2 · lift the bottle and put it down on the plate</strong>
+              <p class="has-text-grey is-italic">Subgoals</p>
+              <ul>
+                <li>one: bottle 1 on plate 1</li>
+              </ul>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- T3
+        <div class="column is-12-mobile is-half-tablet is-half-desktop">
+          <figure class="has-text-centered">
+            <video autoplay muted loop playsinline controls preload="metadata" style="width:100%; height:auto;">
+              <source src="./static/videos/T3 - lift the bowl and place it back on the plate 3 times.mp4" type="video/mp4">
+            </video>
+            <figcaption class="content has-text-left is-size-7 mt-2">
+              <strong>T3 · lift the bowl and place it back on the plate 3 times</strong>
+              <p class="has-text-grey is-italic">Subgoals</p>
+              <ul>
+                <li>one: bowl 1 on plate 1</li>
+                <li>two: bowl 1 on plate 1</li>
+                <li>three: bowl 1 on plate 1</li>
+              </ul>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- T4
+        <div class="column is-12-mobile is-half-tablet is-half-desktop">
+          <figure class="has-text-centered">
+            <video autoplay muted loop playsinline controls preload="metadata" style="width:100%; height:auto;">
+              <source src="./static/videos/T4 - pick up the bottle and put it down the plate 3 times.mp4" type="video/mp4">
+            </video>
+            <figcaption class="content has-text-left is-size-7 mt-2">
+              <strong>T4 · pick up the bottle and put it down the plate 3 times</strong>
+              <p class="has-text-grey is-italic">Subgoals</p>
+              <ul>
+                <li>one: bottle 1 on plate 1</li>
+                <li>two: bottle 1 on plate 1</li>
+                <li>three: bottle 1 on plate 1</li>
+              </ul>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- T5
+        <div class="column is-12-mobile is-half-tablet is-half-desktop">
+          <figure class="has-text-centered">
+            <video autoplay muted loop playsinline controls preload="metadata" style="width:100%; height:auto;">
+              <source src="./static/videos/T5 - lift the bowl and place it back on the plate 5 times.mp4" type="video/mp4">
+            </video>
+            <figcaption class="content has-text-left is-size-7 mt-2">
+              <strong>T5 · lift the bowl and place it back on the plate 5 times</strong>
+              <p class="has-text-grey is-italic">Subgoals</p>
+              <ul>
+                <li>one: bowl 1 on plate 1</li>
+                <li>two: bowl 1 on plate 1</li>
+                <li>three: bowl 1 on plate 1</li>
+                <li>four: bowl 1 on plate 1</li>
+                <li>five: bowl 1 on plate 1</li>
+              </ul>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- T6
+        <div class="column is-12-mobile is-half-tablet is-half-desktop">
+          <figure class="has-text-centered">
+            <video autoplay muted loop playsinline controls preload="metadata" style="width:100%; height:auto;">
+              <source src="./static/videos/T6 - pick up the bowl and place it on the plate 7 times.mp4" type="video/mp4">
+            </video>
+            <figcaption class="content has-text-left is-size-7 mt-2">
+              <strong>T6 · pick up the bowl and place it on the plate 7 times</strong>
+              <p class="has-text-grey is-italic">Subgoals</p>
+              <ul>
+                <li>one: bowl 1 on plate 1</li>
+                <li>two: bowl 1 on plate 1</li>
+                <li>three: bowl 1 on plate 1</li>
+                <li>four: bowl 1 on plate 1</li>
+                <li>five: bowl 1 on plate 1</li>
+                <li>six: bowl 1 on plate 1</li>
+                <li>seven: bowl 1 on plate 1</li>
+              </ul>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- T7
+        <div class="column is-12-mobile is-half-tablet is-half-desktop">
+          <figure class="has-text-centered">
+            <video autoplay muted loop playsinline controls preload="metadata" style="width:100%; height:auto;">
+              <source src="./static/videos/T7 - swap the 2 bowls on their plates using the empty plate.mp4" type="video/mp4">
+            </video>
+            <figcaption class="content has-text-left is-size-7 mt-2">
+              <strong>T7 · swap the 2 bowls on their plates using the empty plate</strong>
+              <p class="has-text-grey is-italic">Subgoals</p>
+              <ul>
+                <li>one: bowl 1 on plate 1</li>
+                <li>two: bowl 2 on plate 2</li>
+                <li>three: bowl 1 on plate 3</li>
+              </ul>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- T8
+        <div class="column is-12-mobile is-half-tablet is-half-desktop">
+          <figure class="has-text-centered">
+            <video autoplay muted loop playsinline controls preload="metadata" style="width:100%; height:auto;">
+              <source src="./static/videos/T8 - rotate the 3 bowls on their plates from left to right using the empty plate.mp4" type="video/mp4">
+            </video>
+            <figcaption class="content has-text-left is-size-7 mt-2">
+              <strong>T8 · rotate the 3 bowls on their plates from left to right using the empty plate</strong>
+              <p class="has-text-grey is-italic">Subgoals</p>
+              <ul>
+                <li>one: bowl 1 on plate 1</li>
+                <li>two: bowl 2 on plate 2</li>
+                <li>three: bowl 3 on plate 3</li>
+                <li>four: bowl 1 on plate 4</li>
+              </ul>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- T9
+        <div class="column is-12-mobile is-half-tablet is-half-desktop">
+          <figure class="has-text-centered">
+            <video autoplay muted loop playsinline controls preload="metadata" style="width:100%; height:auto;">
+              <source src="./static/videos/T9 - put the cream cheese in the nearest basket and place that basket in the center.mp4" type="video/mp4">
+            </video>
+            <figcaption class="content has-text-left is-size-7 mt-2">
+              <strong>T9 · put the cream cheese in the nearest basket and place that basket in the center</strong>
+              <p class="has-text-grey is-italic">Subgoals</p>
+              <ul>
+                <li>one: cream cheese 1 in basket 1</li>
+                <li>two: basket 1 in center</li>
+              </ul>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- T10
+        <div class="column is-12-mobile is-half-tablet is-half-desktop">
+          <figure class="has-text-centered">
+            <video autoplay muted loop playsinline controls preload="metadata" style="width:100%; height:auto;">
+              <source src="./static/videos/T10 - put the cream cheese in the nearest basket and place the empty basket in the center.mp4" type="video/mp4">
+            </video>
+            <figcaption class="content has-text-left is-size-7 mt-2">
+              <strong>T10 · put the cream cheese in the nearest basket and place the empty basket in the center</strong>
+              <p class="has-text-grey is-italic">Subgoals</p>
+              <ul>
+                <li>one: cream cheese 1 in basket 1</li>
+                <li>two: basket 2 in center</li>
+              </ul>
+            </figcaption>
+          </figure>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<section class="section" id="acknowledgements">
+  <div class="container content is-max-desktop">
+    <h2 class="title">Acknowledgements</h2>
+    <p>We borrow github page from <a href="https://habicrowd.github.io/">HabiCrowd</a> and <a href="https://hypernerf.github.io/">HyperNeRF</a>. Special thanks to them!
+  </div>
+</section>
+
+<script type="text/javascript" src="./static/slick/slick.min.js"></script>
+</body>
+</html>
