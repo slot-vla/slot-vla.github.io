@@ -263,3 +263,152 @@ body {
   width: 2000%;
   max-width: none !important;
 }
+
+
+/* Videos follow the original project-page layout. */
+.project-video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.camera-labels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.real-example {
+  margin: 2.5rem 0;
+}
+
+/* Keep effectiveness and efficiency distinct within the original monochrome style. */
+.results-block + .results-block {
+  border-top: 1px solid #000;
+  margin-top: 2.5rem;
+  padding-top: 2.5rem;
+}
+
+/* Monochrome charts use a common zero-based scale within each metric. */
+.chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  margin: 1.5rem 0 1rem;
+  font-size: 0.8rem;
+  color: #000;
+}
+
+.chart-legend > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.chart-legend i {
+  display: inline-block;
+  width: 22px;
+  height: 12px;
+  border: 1px solid #000;
+}
+
+.chart-openvla {
+  background: #fff;
+}
+
+.chart-oc {
+  background: repeating-linear-gradient(135deg, #000 0, #000 1px, #fff 1px, #fff 5px);
+}
+
+.chart-slotvla {
+  background: #000;
+}
+
+.results-chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 3rem;
+  margin-top: 1.5rem;
+}
+
+.result-chart {
+  min-width: 0;
+  color: #000;
+}
+
+.result-chart .title {
+  color: #000;
+  margin-bottom: 1.25rem;
+}
+
+.chart-series {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chart-row {
+  display: grid;
+  grid-template-columns: 65px minmax(0, 1fr) 43px;
+  align-items: center;
+  gap: 10px;
+  margin: 0.8rem 0;
+  font-size: 0.75rem;
+}
+
+.chart-track {
+  display: block;
+  height: 17px;
+}
+
+.chart-bar {
+  display: block;
+  width: var(--bar-width);
+  height: 100%;
+  border: 1px solid #000;
+}
+
+.chart-value {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.chart-scale {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 75px;
+  margin-right: 53px;
+  padding-top: 0.4rem;
+  border-top: 1px solid #000;
+  font-size: 0.65rem;
+}
+
+.chart-note {
+  margin-top: 0.75rem;
+  font-size: 0.75rem;
+}
+
+.chart-direction {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.chart-subgroup + .chart-subgroup {
+  margin-top: 1.75rem;
+}
+
+.chart-group-label {
+  margin-bottom: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+@media screen and (max-width: 700px) {
+  .results-chart-grid {
+    grid-template-columns: 1fr;
+  }
+}

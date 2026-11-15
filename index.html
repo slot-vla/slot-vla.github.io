@@ -1,66 +1,18 @@
 <!DOCTYPE html>
 <html>
-<style>
-  table.libero {
-    width: 100%;
-    border-collapse: collapse;
-    font-family: "Segoe UI", Roboto, Arial, sans-serif;
-    font-size: 14px;
-    color: #222;
-    background-color: #fafafa;
-  }
-
-  table.libero thead {
-    background-color: #e8f0fe;
-    border-bottom: 2px solid #b6c9ff;
-  }
-
-  table.libero th, table.libero td {
-    text-align: left;
-    padding: 10px 12px;
-    vertical-align: top;
-  }
-
-  table.libero th {
-    font-weight: 600;
-    color: #1a237e;
-    letter-spacing: 0.02em;
-  }
-
-  table.libero tbody tr:nth-child(odd) {
-    background-color: #fdfdfd;
-  }
-
-  table.libero tbody tr:nth-child(even) {
-    background-color: #f3f6fc;
-  }
-
-  table.libero tbody tr:hover {
-    background-color: #e1ebff;
-    transition: background-color 0.2s ease;
-  }
-
-  table.libero td {
-    border-bottom: 1px solid #ddd;
-  }
-
-  table.libero td br {
-    line-height: 1.4;
-  }
-</style>
 <head>
   <meta charset="utf-8">
   <meta name="description"
-        content="SlotVLA: Towards Modeling of Object-Relation Representationsin Robotic Manipulation">
+        content="SlotVLA: Towards Modeling of Object-Relation Representations in Robotic Manipulation">
   <meta name="keywords" content="embodied AI, benchmark, object-centric learning, robot manipulation">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta property="og:image" content="./static/images/liberomem.png"/>
+  <meta property="og:image" content="./static/images/liberoplus.png"/>
   <link rel="image_src" href="./static/images/liberoplus.png">
   <link rel="icon"
         type="image/x-icon"
         href="./static/images/liberoplus.ico"/>
 
-  <title>SlotVLA: Towards Modeling of Object-Relation Representationsin Robotic Manipulation</title>
+  <title>SlotVLA: Towards Modeling of Object-Relation Representations in Robotic Manipulation</title>
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-EDF010G6PN"></script>
@@ -98,6 +50,7 @@
   <script defer src="./static/js/fontawesome.all.min.js"></script>
   <script src="./static/js/bulma-slider.min.js"></script>
   <script src="./static/js/index.js"></script>
+  <script defer src="./static/js/media.js"></script>
 </head>
 <body>
 
@@ -117,7 +70,7 @@
     <div class="container">
       <div class="container has-text-centered">
         <h1 class="title is-1 publication-title">
-          SlotVLA: Towards Modeling of Object-Relation Representationsin Robotic Manipulation
+          SlotVLA: Towards Modeling of Object-Relation Representations in Robotic Manipulation
         </h1>
         
         <div class="column is-full_width">
@@ -187,7 +140,7 @@
         <div class="column has-text-centered">
           <div class="publication-links">
             <span class="link-block">
-                <a href="" class="external-link button is-normal is-rounded is-dark">
+                <a href="https://arxiv.org/pdf/2511.06754" class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                       <i class="fas fa-file-pdf"></i>
                   </span>
@@ -228,55 +181,41 @@
   </div>
 </section>
 
-<section class="hero teaser">
-  <div class="hero-body">
-    <div class="container is-max-desktop">
-      <div id="wrapper"> 
-	<div style="max-width: 1200px; margin: 0 auto;">
-  	<img
-    		src="./static/images/liberoplus.png"
-    		alt="Scene overview"
-    		style="width: 100%; height: auto; display: block; object-fit: cover;"
-  	/>
-  </div>
-  <div class="clear"></div> 
-  </div>
-  <h2 class="subtitle has-text-centered">
-    <br> Object–relation-centric multitask robotic manipulation for efficient, interpretable control.
-    <br> – LIBERO+: Object-annotated benchmark for structured reasoning.
-    <br> – SlotVLA: Slot-based model for action generation from compact object–relation representations.
-  </h2>
-  </div>  
+<section class="section" id="film">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Video Overview</h2>
+    <video id="overview-video" class="project-video" controls playsinline preload="none"
+           poster="./static/images/video-poster.webp" width="1280" height="720"
+           aria-label="SlotVLA research overview and demonstrations">
+      <source src="./static/media/slotvla-presentation.mp4" type="video/mp4">
+      <a href="./static/media/slotvla-presentation.mp4">Download the overview video.</a>
+    </video>
+    <div class="buttons is-centered mt-4" aria-label="Video chapters">
+      <button class="button is-small is-light" type="button" data-seek="0">00:00 · Motivation</button>
+      <button class="button is-small is-light" type="button" data-seek="20">00:20 · LIBERO+</button>
+      <button class="button is-small is-light" type="button" data-seek="38">00:38 · Method</button>
+      <button class="button is-small is-light" type="button" data-seek="57">00:57 · Simulation</button>
+      <button class="button is-small is-light" type="button" data-seek="108">01:48 · Real robot</button>
+    </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="abstract">
   <div class="container is-max-desktop">
-
-    <!-- Abstract. -->
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Abstract</h2>
-        <div class="content has-text-justified">
+    <h2 class="title is-3 has-text-centered">Abstract</h2>
+    <div class="content has-text-justified">
 <p style="font-family: 'Segoe UI', Roboto, Arial, sans-serif; line-height: 1.6; color: #222; font-size: 18px;">
   Inspired by how humans reason over discrete objects and their relationships, we explore whether compact object-centric and object-relation representations can form a foundation for multitask robotic manipulation. Most exist- ing robotic multitask models rely on dense embeddings that entangle both object and background cues, raising concerns about both efficiency and interpretability. In contrast, we study object–relation-centric representations as a pathway to more structured, efficient, and explainable visuomotor control. Our contributions are two-fold. First, we introduce LIBERO+, a fine-grained benchmark dataset designed to enable and evaluate object-relation reasoning in robotic manipulation. Unlike prior datasets, LIBERO+ provides object-centric annotations that enrich demonstrations with box- and mask-level labels as well as instance-level temporal tracking, supporting compact and interpretable visuomotor representations. Second, we propose SlotVLA, a slot-attention–based framework that captures both objects and their relations for action decoding. It uses a slot-based visual tokenizer to maintain consistent temporal object representations, a relation-centric decoder to produce task-relevant embeddings, and an LLM-driven module that translates these embeddings into executable actions. Experi- ments on LIBERO+ demonstrate that object-centric slot and object-relation slot representations drastically reduce the num- ber of required visual tokens, while providing competitive generalization. Together, LIBERO+ and SlotVLA provide a compact, interpretable, and effective foundation for advancing object–relation-centric robotic manipulation.
           </p>
         </div>
-      </div>
-    </div>
-    <!--/ Abstract. -->
   </div>
 </section>
 
 
-<section class="hero teaser">
+<section class="hero teaser" id="key-contributions">
   <div class="hero-body">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Key Contributions</h2>
-      </div>
-    </div>
     <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Key Contributions</h2>
       <div class="content has-text-justified">
         <p><strong>LIBERO+</strong> augments demonstrations with structured object-centric annotations across RGB and depth:</p>
 
@@ -289,12 +228,23 @@
         </ul>
         
         <p>
-        LIBERO+ contains four subsets—Goal, Object, Spatial, and Long—each emphasizing different manipulation challenges while maintaining structured object–relation annotations. 
+        LIBERO+ contains four subsets (Goal, Object, Spatial, and Long), each emphasizing different manipulation challenges while maintaining structured object–relation annotations.
         We retain native action labels but remove redundant no-op actions to reduce idle frames and improve alignment between object dynamics and supervision. 
         The result is a compact, semantically grounded benchmark designed for efficient and interpretable object–relation-centric VLA reasoning.
         The statistical summary of LIBERO+, constructed from four subsets: LIBERO-Object (L-Object), LIBERO-Goal (L- Goal), LIBERO-Spatial (L-Spatial), and LIBERO-Long (L- Long), is presented in Table I.  
       </p>
       </div>
+
+      <figure class="mb-6" id="libero-plus-figure">
+        <img src="./static/images/liberoplus.png"
+             alt="LIBERO+ dataset overview"
+             style="width: 100%; height: auto; display: block; object-fit: cover;">
+        <figcaption class="subtitle has-text-centered mt-4">
+          Object–relation-centric multitask robotic manipulation for efficient, interpretable control.
+          <br> – LIBERO+: Object-annotated benchmark for structured reasoning.
+          <br> – SlotVLA: Slot-based model for action generation from compact object–relation representations.
+        </figcaption>
+      </figure>
 
         <div style="max-width: 1200px; margin: 0 auto; text-align: center;">
   <img 
@@ -328,7 +278,7 @@
   <div class="hero-body">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
-        <h2 class="title is-3">Visualizations</h2>
+        <h2 class="title is-3 has-text-centered">Visualizations</h2>
         <p class="subtitle is-6">LIBERO-Mem tasks T1–T10 with ordered subgoal notes</p>
       </div>
     </div>
@@ -522,9 +472,318 @@
   </div>
 </section> -->
 
+<section class="section" id="visualizations">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Slot Visualizations</h2>
+    <div class="content">
+      <p>For the task “Put the bowl on the stove,” slots attend to the gripper, bowl, and stove, while task-aware filtering suppresses irrelevant objects.</p>
+    </div>
+    <figure>
+      <a href="./static/images/paper/slot-decomposition.webp" aria-label="View the full slot decomposition">
+        <img src="./static/images/paper/slot-decomposition.webp" loading="lazy" width="1800" height="164"
+             alt="Input image and attention maps for all 16 slots. Slots 0, 1, and 2 attend to the gripper, bowl, and stove.">
+      </a>
+      <figcaption class="has-text-centered is-size-7 mt-2">Task-relevant slots bind to objects. Click the figure to inspect all slots.</figcaption>
+    </figure>
+    <figure class="mt-6">
+      <a href="./static/images/paper/tracked-trajectory.webp" aria-label="View the full tracked trajectory">
+        <img src="./static/images/paper/tracked-trajectory.webp" loading="lazy" width="1800" height="295"
+             alt="Six frames of the robot placing a bowl on the stove, with consistent slot identities for the gripper, bowl, and stove.">
+      </a>
+      <figcaption class="has-text-centered is-size-7 mt-2">The same slots track the gripper, bowl, and stove throughout the manipulation.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="results">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Results</h2>
+
+    <div class="results-block" aria-labelledby="effectiveness-title">
+      <h3 class="title is-4" id="effectiveness-title">Effectiveness</h3>
+      <div class="chart-legend" aria-label="Chart legend">
+        <span><i class="chart-openvla" aria-hidden="true"></i> OpenVLA</span>
+        <span><i class="chart-oc" aria-hidden="true"></i> Ours: object-centric (OC, 4 slots)</span>
+        <span><i class="chart-slotvla" aria-hidden="true"></i> Ours: object–relation-centric (ORC, 20–28 tokens)</span>
+      </div>
+      <p class="is-size-7 mb-4">Average task success (%). Higher is better. Each subset contains 10 tasks, evaluated with 20 rollouts per task.</p>
+      <div id="effectiveness-charts">
+        <div aria-labelledby="strengths-title">
+          <h4 class="title is-5 mt-5" id="strengths-title">Strengths: object-focused tasks</h4>
+          <div class="content">
+            <p>SlotVLA achieves <strong>86% success on LIBERO-Goal</strong> and <strong>91% on LIBERO-Object</strong>, exceeding OpenVLA by 9 and 21 percentage points. Our four-slot OC variant already matches OpenVLA on Goal and improves Object success from 70% to 90%. Relation modeling further improves both subsets.</p>
+          </div>
+          <div class="results-chart-grid" id="strengths-charts">
+        <figure class="result-chart" aria-labelledby="chart-goal-title">
+          <figcaption class="title is-6" id="chart-goal-title">LIBERO-Goal</figcaption>
+        <ul class="chart-series">
+          <li class="chart-row" data-value="77" data-max="100">
+            <span class="chart-model">OpenVLA</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-openvla" style="--bar-width: 77.00000%"></span></span>
+            <span class="chart-value">77%</span>
+          </li>
+          <li class="chart-row" data-value="77" data-max="100">
+            <span class="chart-model">OC (4 slots)</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-oc" style="--bar-width: 77.00000%"></span></span>
+            <span class="chart-value">77%</span>
+          </li>
+          <li class="chart-row" data-value="86" data-max="100">
+            <span class="chart-model">ORC</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-slotvla" style="--bar-width: 86.00000%"></span></span>
+            <span class="chart-value">86%</span>
+          </li>
+        </ul>
+        <div class="chart-scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+          <p class="chart-note">ORC vs. OC: +9 percentage points</p>
+        </figure>
+        <figure class="result-chart" aria-labelledby="chart-object-title">
+          <figcaption class="title is-6" id="chart-object-title">LIBERO-Object</figcaption>
+        <ul class="chart-series">
+          <li class="chart-row" data-value="70" data-max="100">
+            <span class="chart-model">OpenVLA</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-openvla" style="--bar-width: 70.00000%"></span></span>
+            <span class="chart-value">70%</span>
+          </li>
+          <li class="chart-row" data-value="90" data-max="100">
+            <span class="chart-model">OC (4 slots)</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-oc" style="--bar-width: 90.00000%"></span></span>
+            <span class="chart-value">90%</span>
+          </li>
+          <li class="chart-row" data-value="91" data-max="100">
+            <span class="chart-model">ORC</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-slotvla" style="--bar-width: 91.00000%"></span></span>
+            <span class="chart-value">91%</span>
+          </li>
+        </ul>
+        <div class="chart-scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+          <p class="chart-note">ORC vs. OC: +1 percentage point</p>
+        </figure>
+          </div>
+        </div>
+        <div class="mt-6" aria-labelledby="weaknesses-title">
+          <h4 class="title is-5" id="weaknesses-title">Weaknesses: spatial and long-horizon tasks</h4>
+          <div class="content">
+            <p>ORC improves over object-only slots, but trails OpenVLA on <strong>Spatial (60% vs. 72%)</strong> and <strong>Long (31% vs. 56%)</strong>. Changing layouts, larger object sets, and longer action sequences expose the remaining limitations in object coverage and relational reasoning.</p>
+          </div>
+          <div class="results-chart-grid" id="weaknesses-charts">
+        <figure class="result-chart" aria-labelledby="chart-spatial-title">
+          <figcaption class="title is-6" id="chart-spatial-title">LIBERO-Spatial</figcaption>
+        <ul class="chart-series">
+          <li class="chart-row" data-value="72" data-max="100">
+            <span class="chart-model">OpenVLA</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-openvla" style="--bar-width: 72.00000%"></span></span>
+            <span class="chart-value">72%</span>
+          </li>
+          <li class="chart-row" data-value="48" data-max="100">
+            <span class="chart-model">OC (4 slots)</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-oc" style="--bar-width: 48.00000%"></span></span>
+            <span class="chart-value">48%</span>
+          </li>
+          <li class="chart-row" data-value="60" data-max="100">
+            <span class="chart-model">ORC</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-slotvla" style="--bar-width: 60.00000%"></span></span>
+            <span class="chart-value">60%</span>
+          </li>
+        </ul>
+        <div class="chart-scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+          <p class="chart-note">ORC vs. OpenVLA: 12 percentage points lower</p>
+        </figure>
+        <figure class="result-chart" aria-labelledby="chart-long-title">
+          <figcaption class="title is-6" id="chart-long-title">LIBERO-Long</figcaption>
+        <ul class="chart-series">
+          <li class="chart-row" data-value="56" data-max="100">
+            <span class="chart-model">OpenVLA</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-openvla" style="--bar-width: 56.00000%"></span></span>
+            <span class="chart-value">56%</span>
+          </li>
+          <li class="chart-row" data-value="12" data-max="100">
+            <span class="chart-model">OC (4 slots)</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-oc" style="--bar-width: 12.00000%"></span></span>
+            <span class="chart-value">12%</span>
+          </li>
+          <li class="chart-row" data-value="31" data-max="100">
+            <span class="chart-model">ORC</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-slotvla" style="--bar-width: 31.00000%"></span></span>
+            <span class="chart-value">31%</span>
+          </li>
+        </ul>
+        <div class="chart-scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+          <p class="chart-note">ORC vs. OpenVLA: 25 percentage points lower</p>
+        </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="results-block" aria-labelledby="efficiency-title">
+      <h3 class="title is-4" id="efficiency-title">Efficiency: compact representations, lower computation</h3>
+      <div class="content">
+        <p>Our <strong>four-slot object-centric variant (OC)</strong> uses <strong>64× fewer visual tokens</strong> and <strong>3.7–3.8× less computation</strong> than OpenVLA. With just four slots, it matches OpenVLA's <strong>77% success on Goal</strong> and achieves <strong>90% on Object</strong>, compared with 70% for OpenVLA.</p>
+        <p>Our <strong>object–relation-centric variant (ORC)</strong> adds relation tokens, improving success across all four subsets while still using <strong>9.1–12.8× fewer visual tokens</strong> and approximately <strong>3× less computation</strong> than OpenVLA.</p>
+      </div>
+      <div class="results-chart-grid" id="efficiency-charts">
+        <figure class="result-chart" aria-labelledby="chart-tokens-title">
+          <figcaption class="title is-6" id="chart-tokens-title">Visual tokens <span class="chart-direction">↓ Lower is better</span></figcaption>
+          <div class="chart-subgroup">
+            <p class="chart-group-label">Goal</p>
+        <ul class="chart-series">
+          <li class="chart-row" data-value="256" data-max="256">
+            <span class="chart-model">OpenVLA</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-openvla" style="--bar-width: 100.00000%"></span></span>
+            <span class="chart-value">256</span>
+          </li>
+          <li class="chart-row" data-value="4" data-max="256">
+            <span class="chart-model">OC (4 slots)</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-oc" style="--bar-width: 1.56250%"></span></span>
+            <span class="chart-value">4</span>
+          </li>
+          <li class="chart-row" data-value="20" data-max="256">
+            <span class="chart-model">ORC</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-slotvla" style="--bar-width: 7.81250%"></span></span>
+            <span class="chart-value">20</span>
+          </li>
+        </ul>
+        <div class="chart-scale" aria-hidden="true"><span>0</span><span>128</span><span>256</span></div>
+          </div>
+          <div class="chart-subgroup">
+            <p class="chart-group-label">Object / Spatial / Long</p>
+        <ul class="chart-series">
+          <li class="chart-row" data-value="256" data-max="256">
+            <span class="chart-model">OpenVLA</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-openvla" style="--bar-width: 100.00000%"></span></span>
+            <span class="chart-value">256</span>
+          </li>
+          <li class="chart-row" data-value="4" data-max="256">
+            <span class="chart-model">OC (4 slots)</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-oc" style="--bar-width: 1.56250%"></span></span>
+            <span class="chart-value">4</span>
+          </li>
+          <li class="chart-row" data-value="28" data-max="256">
+            <span class="chart-model">ORC</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-slotvla" style="--bar-width: 10.93750%"></span></span>
+            <span class="chart-value">28</span>
+          </li>
+        </ul>
+        <div class="chart-scale" aria-hidden="true"><span>0</span><span>128</span><span>256</span></div>
+          </div>
+        </figure>
+        <figure class="result-chart" aria-labelledby="chart-compute-title">
+          <figcaption class="title is-6" id="chart-compute-title">Computation (GFLOPs) <span class="chart-direction">↓ Lower is better</span></figcaption>
+          <div class="chart-subgroup">
+            <p class="chart-group-label">Goal</p>
+        <ul class="chart-series">
+          <li class="chart-row" data-value="2112" data-max="2112">
+            <span class="chart-model">OpenVLA</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-openvla" style="--bar-width: 100.00000%"></span></span>
+            <span class="chart-value">2,112</span>
+          </li>
+          <li class="chart-row" data-value="561" data-max="2112">
+            <span class="chart-model">OC (4 slots)</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-oc" style="--bar-width: 26.56250%"></span></span>
+            <span class="chart-value">561</span>
+          </li>
+          <li class="chart-row" data-value="697" data-max="2112">
+            <span class="chart-model">ORC</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-slotvla" style="--bar-width: 33.00189%"></span></span>
+            <span class="chart-value">697</span>
+          </li>
+        </ul>
+        <div class="chart-scale" aria-hidden="true"><span>0</span><span>1056</span><span>2,112</span></div>
+          </div>
+          <div class="chart-subgroup">
+            <p class="chart-group-label">Object / Spatial / Long</p>
+        <ul class="chart-series">
+          <li class="chart-row" data-value="2112" data-max="2112">
+            <span class="chart-model">OpenVLA</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-openvla" style="--bar-width: 100.00000%"></span></span>
+            <span class="chart-value">2,112</span>
+          </li>
+          <li class="chart-row" data-value="568" data-max="2112">
+            <span class="chart-model">OC (4 slots)</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-oc" style="--bar-width: 26.89394%"></span></span>
+            <span class="chart-value">568</span>
+          </li>
+          <li class="chart-row" data-value="723" data-max="2112">
+            <span class="chart-model">ORC</span>
+            <span class="chart-track" aria-hidden="true"><span class="chart-bar chart-slotvla" style="--bar-width: 34.23295%"></span></span>
+            <span class="chart-value">723</span>
+          </li>
+        </ul>
+        <div class="chart-scale" aria-hidden="true"><span>0</span><span>1056</span><span>2,112</span></div>
+          </div>
+        </figure>
+      </div>
+    </div>
+
+
+  </div>
+</section>
+
+<section class="section" id="real-examples">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Real Data Examples</h2>
+    <div class="content">
+      <p><strong>Setup:</strong> UR10e robot with an Intel RealSense 455 camera.</p>
+    </div>
+
+    <article class="real-example">
+      <h3 class="title is-5">Task 1: Place the mayo in the blue bowl</h3>
+      <figure>
+        <div class="camera-labels"><span>Base camera</span><span>Wrist camera</span></div>
+        <video class="project-video" controls loop muted playsinline preload="none"
+               poster="./static/images/real-task-1.webp" width="1440" height="540"
+               aria-label="Task 1: Place the mayo in the blue bowl, synchronized base and wrist views">
+          <source src="./static/media/real-task-1.mp4" type="video/mp4">
+          <a href="./static/media/real-task-1.mp4">Download Task 1 video.</a>
+        </video>
+      </figure>
+    </article>
+
+    <article class="real-example">
+      <h3 class="title is-5">Task 2: Move the mayo to the right of the blue bowl</h3>
+      <figure>
+        <div class="camera-labels"><span>Base camera</span><span>Wrist camera</span></div>
+        <video class="project-video" controls loop muted playsinline preload="none"
+               poster="./static/images/real-task-2.webp" width="1440" height="540"
+               aria-label="Task 2: Move the mayo to the right of the blue bowl, synchronized base and wrist views">
+          <source src="./static/media/real-task-2.mp4" type="video/mp4">
+          <a href="./static/media/real-task-2.mp4">Download Task 2 video.</a>
+        </video>
+      </figure>
+    </article>
+
+    <article class="real-example">
+      <h3 class="title is-5">Task 3: Place mayo and mustard in the blue bowl</h3>
+      <figure>
+        <div class="camera-labels"><span>Base camera</span><span>Wrist camera</span></div>
+        <video class="project-video" controls loop muted playsinline preload="none"
+               poster="./static/images/real-task-3.webp" width="1440" height="540"
+               aria-label="Task 3: Place mayo and mustard in the blue bowl, synchronized base and wrist views">
+          <source src="./static/media/real-task-3.mp4" type="video/mp4">
+          <a href="./static/media/real-task-3.mp4">Download Task 3 video.</a>
+        </video>
+      </figure>
+    </article>
+
+  </div>
+</section>
+
+<section class="section" id="takeaways">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Takeaways</h2>
+    <div class="content">
+      <ul>
+        <li>Task-relevant objects provide a compact foundation for robot control.</li>
+        <li>Relations between the gripper, objects, and scene help ground action predictions.</li>
+        <li>Complex scenes and long tasks require broader object coverage and stronger spatial reasoning.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="acknowledgements">
   <div class="container content is-max-desktop">
-    <h2 class="title">Acknowledgements</h2>
+    <h2 class="title has-text-centered">Acknowledgements</h2>
     <p>We borrow github page from <a href="https://habicrowd.github.io/">HabiCrowd</a> and <a href="https://hypernerf.github.io/">HyperNeRF</a>. Special thanks to them!
   </div>
 </section>
